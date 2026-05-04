@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Love 💖</title>
+<style>
+    body {
+        margin: 0;
+        font-family: "Comic Sans MS", cursive;
+        background: linear-gradient(#ffd6e7, #fff0f6);
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    h1 {
+        color: #ff4da6;
+        margin-top: 20px;
+    }
+
+    .pixel-heart {
+        width: 100px;
+        height: 100px;
+        margin: 20px auto;
+        background: red;
+        clip-path: polygon(
+            50% 90%, 90% 50%, 75% 20%, 50% 35%, 
+            25% 20%, 10% 50%
+        );
+        animation: beat 1s infinite;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 10px;
+        padding: 10px;
+    }
+
+    @keyframes beat {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+        100% { transform: scale(1); }
+    }
+
+    .message-box {
+        background: white;
+        border-radius: 20px;
+        padding: 15px;
+        margin: 20px auto;
+        width: 300px;
+        box-shadow: 0 0 10px pink;
+    }
+
+    .letter {
+        background: #fff;
+        border: 2px dashed pink;
+        padding: 15px;
+        width: 280px;
+        margin: 20px auto;
+        cursor: pointer;
+        border-radius: 10px;
+    }
+
+    .letter-content {
+        display: none;
+        margin-top: 10px;
+        text-align: left;
+        font-size: 14px;
+        color: #444;
+    }
+
+    .plane {
+        margin-top: 40px;
+        font-size: 20px;
+        animation: fly 8s linear infinite;
+    }
+
+    @keyframes fly {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(100%); }
+    }
+
+    .clock {
+        margin-top: 30px;
+        font-size: 18px;
+        color: #ff4da6;
+    }
+
+    .kitty {
+        font-size: 40px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="kitty">🐱🎀</div>
+
+<h1>Hello, YOU 💕</h1>
+
+<div class="message-box">
+    The first message I sent you:<br>
+    <strong><img src ="text2.jpeg" width="300" height="200"> </strong>
+</div>
+
+<div class="pixel-heart">
+    My heart<br>beats for you 💗
+</div>
+
+<div class="letter" onclick="openLetter()">
+    💌 Click to open your letter 💌
+
+    <div class="letter-content" id="letterContent">
+        <p>
+        Dear Lilly,<br><br>
+
+        I just want you to know how much you truly mean to me.  
+        I love you more than words could ever fully explain.  
+        Every day, I’m grateful that you chose me to be in your life.<br><br>
+
+        Thank you for loving me for who I am and for accepting me, especially as a trans man.  
+        That means more to me than I could ever put into words.  
+        You make me feel seen, safe, and understood in a way I never thought was possible.<br><br>
+
+        I’m so lucky to have someone as amazing, kind, and beautiful as you.  
+        You are genuinely one of the best things that has ever happened to me.<br><br>
+
+        No matter what happens, no matter the circumstances, I want you to know  
+        I will always be here for you. Always.<br><br>
+
+        I miss you so much, and I can’t wait to see you again.  
+        Being with you is my favorite place in the world.<br><br>
+
+        Forever yours ❤️ 
+		Andrego
+        </p>
+    </div>
+</div>
+
+<div class="plane">
+    ✈️ JHB → CPT (≈ 1,400 km apart, but my heart is always with you 💕)
+</div>
+
+<div class="clock" id="clock">
+    Thinking of you every second...
+</div>
+
+<script>
+function openLetter() {
+    const content = document.getElementById("letterContent");
+    content.style.display = content.style.display === "block" ? "none" : "block";
+}
+
+function updateClock() {
+    const now = new Date();
+    document.getElementById("clock").innerHTML =
+        "Thinking & missing you every hour, minute, and second 💗<br>" +
+        now.toLocaleTimeString();
+}
+
+setInterval(updateClock, 1000);
+updateClock();
+</script>
+<svg width="200" height="200" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+  <g>
+    <animateTransform attributeName="transform"
+      type="scale"
+      values="1;1.2;1"
+      dur="1s"
+      repeatCount="indefinite"/>
+
+    <rect x="4" y="1" width="2" height="2" fill="#ff4da6"/>
+    <rect x="10" y="1" width="2" height="2" fill="#ff4da6"/>
+
+    <rect x="2" y="3" width="12" height="2" fill="#ff4da6"/>
+    <rect x="1" y="5" width="14" height="2" fill="#ff4da6"/>
+    <rect x="2" y="7" width="12" height="2" fill="#ff4da6"/>
+    <rect x="3" y="9" width="10" height="2" fill="#ff4da6"/>
+    <rect x="4" y="11" width="8" height="2" fill="#ff4da6"/>
+    <rect x="5" y="13" width="6" height="2" fill="#ff4da6"/>
+  </g>
+</svg>
+</body>
+</html>
